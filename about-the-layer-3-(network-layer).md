@@ -168,7 +168,7 @@ Yes, many routers can assign IP addresses using a service called DHCP (Dynamic H
 
 When a new device connects to the network, the router automatically gives it an IP address, along with other important settings like the subnet mask, gateway, and DNS server. This makes it easier to manage devices without manually setting IPs for each one.
 
-### What is the DHCP?
+## What is the DHCP?
 DHCP (Dynamic Host Configuration Protocol) is a network protocol that allows devices on a network to automatically receive an IP address and other network settings (like subnet mask, gateway, and DNS).
 
 <p align="center">
