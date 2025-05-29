@@ -66,11 +66,11 @@ When one device sends data, it first travels to the central device, which then f
 Unlike bus or ring topologies, data does **not** need to pass through other nodes.
 
 
-### Advantages:
+** Advantages **:
 - **Better performance** – data avoids unnecessary nodes.
 - **Fault-tolerant** – if one device or cable fails, the rest still work.
 
-### Disadvantage:
+** Disadvantage **:
 - **Single point of failure** – if the central hub or switch goes down, the entire network stops working.
 
 <h3 align="center">Extended-Star Topology</h3>
