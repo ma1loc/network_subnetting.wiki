@@ -118,7 +118,7 @@ The router is a physical device that looks like this in the real world:
 
 
 
-As the name suggests, a router is for routing — meaning redirecting something to someone else.  
+As the name suggests, a router is for routing, meaning redirecting something to someone else.  
 The router, as a physical device, operates at the **Network Layer (Layer 3)** of the OSI model.
 
 Here, we will talk about something this layer adds to the data from the layer above — the **network layer header**.  
@@ -168,7 +168,7 @@ Yes, many routers can assign IP addresses using a service called DHCP (Dynamic H
 
 When a new device connects to the network, the router automatically gives it an IP address, along with other important settings like the subnet mask, gateway, and DNS server. This makes it easier to manage devices without manually setting IPs for each one.
 
-## What is the DHCP?
+## What is DHCP?
 DHCP (Dynamic Host Configuration Protocol) is a network protocol that allows devices on a network to automatically receive an IP address and other network settings (like subnet mask, gateway, and DNS).
 
 <p align="center">
@@ -177,7 +177,7 @@ DHCP (Dynamic Host Configuration Protocol) is a network protocol that allows dev
 
 Instead of manually configuring IPs for every device, DHCP saves time and reduces errors by assigning them dynamically.
 
-If you understand how DHCP works, you’ll find tools like NetPractise much easier—because without DHCP, you'd have to configure IP addresses manually for each device on the network.
+If you understand how DHCP works, you’ll find tools like NetPractise much easier, because without DHCP, you'd have to configure IP addresses manually for each device on the network.
 
 So in short:
 
