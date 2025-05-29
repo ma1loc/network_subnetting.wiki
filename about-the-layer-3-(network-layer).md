@@ -20,7 +20,7 @@ You have a range of classes you can use based on the number of LAN devices. If y
 
 ---
 
-## The 5 Classes:
+## The 5 Classes of IPv4
 
 - **Class A** → `10.0.0.0/8`
 - **Class B** → `172.0.0.0/16`
