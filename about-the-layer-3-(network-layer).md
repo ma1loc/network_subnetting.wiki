@@ -40,7 +40,7 @@ You have a range of classes you can use based on the number of LAN devices. If y
 
 ---
 
-## Let's talk about the **gateway** and the **broadcast** of an IP address (IPv4):
+## Let's talk about the **gateway** and the **broadcast** of IPv4:
 
 You might ask: Why not 255 and 256?  
 Here’s the idea: the first address (ending in `.0`) is the **network address**, and the last one (ending in `.255`) is the **broadcast address**.  
