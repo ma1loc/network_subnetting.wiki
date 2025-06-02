@@ -9,6 +9,13 @@ The switch is a physical device that looks like this in the real world:
   <img src="https://github.com/user-attachments/assets/35ec730d-8afc-439a-8cc9-983f8e4004dc" width="600"/>
 </p>
 
+## What is the Data Link Layer (Layer 2)?
+Layer 2 of the OSI model is responsible for **node-to-node delivery** of data. It ensures that data is **properly formatted into frames**, manages **MAC addressing**, and controls **how devices access the physical medium** (like Ethernet).
+
+- Handles: **Framing**, **MAC addresses**, **Error detection**, **Flow control**
+- Devices that operate here: **Switches**, **NICs**, and **bridges**
+
+
 A switch is a physical device that operates mainly at Layer 2 (the Data Link Layer) of the OSI model—not the physical layer. It uses MAC addresses to forward data between devices in a Local Area Network (LAN).
 
 Just like IP packets have a source and destination IP address, Ethernet frames have a source and destination MAC address.
@@ -88,4 +95,16 @@ While adding extra devices introduces more potential points of failure, the desi
 
 > there's other topology like; mesh, full-mesh, and more you can find it [Here](https://blog.boson.com/bid/87993/back-to-the-basics-networks-and-topologies)
 
-# >>> NOT FINISHED YET
+### MAC Address Table (a.k.a. Forwarding Table)
+
+Switches keep a small table in memory called a **MAC address table**.  
+It maps **MAC addresses** to specific **ports**.
+
+When a frame arrives:
+1. The switch looks at the **source MAC** and **learns** which port it's on.
+2. It checks the **destination MAC**:
+   - If found: forwards frame to the correct port.
+   - If not found: **floods** the frame to all ports except the one it came from.
+
+
+### Ethernet Frame Structure:
